@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+studydesk_data.json
+studydesk_users_data.json
+app/db/studydesk.db
+task_photos/

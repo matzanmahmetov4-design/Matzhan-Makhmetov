@@ -1,0 +1,972 @@
+{
+  "111": {
+    "user": {
+      "name": "111",
+      "group": "",
+      "email": "222@gmail.com",
+      "username": "111"
+    },
+    "settings": {
+      "lang": "ru",
+      "dark_theme": false,
+      "remind_24h": true,
+      "remind_day": true
+    },
+    "week_index": 1,
+    "subjects": [
+      {
+        "id": "sub-prog",
+        "name": {
+          "ru": "Программирование",
+          "kz": "Бағдарламалау",
+          "en": "Programming"
+        },
+        "short": {
+          "ru": "Прогр.",
+          "kz": "Бағд.",
+          "en": "Prog."
+        },
+        "teacher": "Касымов А.К.",
+        "color": "#2F5BEA",
+        "grades": [
+          {
+            "title": "Лабораторная работа №6",
+            "score": 90
+          },
+          {
+            "title": "Лабораторная работа №7",
+            "score": 86
+          }
+        ],
+        "materials": [
+          {
+            "title": "Конспект лекций: ООП и архитектура",
+            "url": "https://docs.studydesk.kz/oop"
+          },
+          {
+            "title": "Методичка к лабораторной работе №8",
+            "url": "https://docs.studydesk.kz/lab8"
+          }
+        ],
+        "notes": "Подготовить отчёт по лабораторной работе №8 и приложить скриншоты интерфейса."
+      },
+      {
+        "id": "sub-db",
+        "name": {
+          "ru": "Базы данных",
+          "kz": "Деректер қоры",
+          "en": "Databases"
+        },
+        "short": {
+          "ru": "БД",
+          "kz": "ДҚ",
+          "en": "DB"
+        },
+        "teacher": "Куспанова Е.Б.",
+        "color": "#16A34A",
+        "grades": [
+          {
+            "title": "Проектирование ER-диаграммы",
+            "score": 82
+          },
+          {
+            "title": "SQL-запросы и нормализация",
+            "score": 76
+          }
+        ],
+        "materials": [
+          {
+            "title": "Справочник по PostgreSQL",
+            "url": "https://postgresql.org/docs"
+          }
+        ],
+        "notes": "Повторить 3-ю нормальную форму перед СРСП по методам проектирования БД."
+      },
+      {
+        "id": "sub-eng",
+        "name": {
+          "ru": "Английский язык",
+          "kz": "Ағылшын тілі",
+          "en": "English Language"
+        },
+        "short": {
+          "ru": "Англ.",
+          "kz": "Ағылш.",
+          "en": "Eng."
+        },
+        "teacher": "Есимханова А.С. (Academic English)",
+        "color": "#7C3AED",
+        "grades": [
+          {
+            "title": "Academic Essay",
+            "score": 94
+          },
+          {
+            "title": "Speaking Presentation",
+            "score": 90
+          }
+        ],
+        "materials": [
+          {
+            "title": "Vocabulary List: IT & Design",
+            "url": "https://docs.studydesk.kz/eng-vocab"
+          }
+        ],
+        "notes": "Подготовить презентацию на 5 минут по теме UI/UX дизайна."
+      },
+      {
+        "id": "sub-phys",
+        "name": {
+          "ru": "Физика",
+          "kz": "Физика",
+          "en": "Physics"
+        },
+        "short": {
+          "ru": "Физика",
+          "kz": "Физика",
+          "en": "Physics"
+        },
+        "teacher": "Ахметова Е.С.",
+        "color": "#F59E0B",
+        "grades": [
+          {
+            "title": "Лабораторная работа №4",
+            "score": 74
+          }
+        ],
+        "materials": [
+          {
+            "title": "Сборник формул по механике",
+            "url": "https://docs.studydesk.kz/physics"
+          }
+        ],
+        "notes": "Оформить расчёты погрешностей для лабораторной работы №5."
+      },
+      {
+        "id": "sub-1795793976643",
+        "name": {
+          "ru": "Тренировка",
+          "kz": "Тренировка",
+          "en": "Тренировка"
+        },
+        "short": {
+          "ru": "Трениро.",
+          "kz": "Трениро.",
+          "en": "Трениро."
+        },
+        "teacher": "—",
+        "color": "#2F5BEA",
+        "grades": [],
+        "materials": [],
+        "notes": ""
+      },
+      {
+        "id": "sub-1795794656217",
+        "name": {
+          "ru": "явавуауауа",
+          "kz": "явавуауауа",
+          "en": "явавуауауа"
+        },
+        "short": {
+          "ru": "явавуау.",
+          "kz": "явавуау.",
+          "en": "явавуау."
+        },
+        "teacher": "—",
+        "color": "#2F5BEA",
+        "grades": [],
+        "materials": [],
+        "notes": ""
+      }
+    ],
+    "schedule": [
+      {
+        "id": "c1",
+        "day": "Пн",
+        "time": "09:00",
+        "subject_id": "sub-prog",
+        "room": "Ауд. 305",
+        "type": "Лекция"
+      },
+      {
+        "id": "c2",
+        "day": "Пн",
+        "time": "13:00",
+        "subject_id": "sub-db",
+        "room": "Комп. класс 201",
+        "type": "Лабораторная работа"
+      },
+      {
+        "id": "c3",
+        "day": "Вт",
+        "time": "09:00",
+        "subject_id": "sub-db",
+        "room": "Ауд. 410",
+        "type": "Лекция"
+      },
+      {
+        "id": "c4",
+        "day": "Вт",
+        "time": "11:00",
+        "subject_id": "sub-eng",
+        "room": "Ауд. 112",
+        "type": "Практика"
+      },
+      {
+        "id": "c5",
+        "day": "Вт",
+        "time": "15:00",
+        "subject_id": "sub-phys",
+        "room": "Лаб. 104",
+        "type": "Лабораторная работа"
+      },
+      {
+        "id": "c6",
+        "day": "Ср",
+        "time": "11:00",
+        "subject_id": "sub-eng",
+        "room": "Ауд. 112",
+        "type": "Практика"
+      },
+      {
+        "id": "c7",
+        "day": "Ср",
+        "time": "15:00",
+        "subject_id": "sub-prog",
+        "room": "Комп. класс 302",
+        "type": "Лабораторная работа"
+      },
+      {
+        "id": "c8",
+        "day": "Чт",
+        "time": "09:00",
+        "subject_id": "sub-prog",
+        "room": "Комп. класс 302",
+        "type": "Практика"
+      },
+      {
+        "id": "c9",
+        "day": "Чт",
+        "time": "13:00",
+        "subject_id": "sub-phys",
+        "room": "Ауд. 215",
+        "type": "Лекция"
+      },
+      {
+        "id": "c10",
+        "day": "Пт",
+        "time": "09:00",
+        "subject_id": "sub-db",
+        "room": "Комп. класс 201",
+        "type": "Практика"
+      },
+      {
+        "id": "c11",
+        "day": "Пт",
+        "time": "13:00",
+        "subject_id": "sub-phys",
+        "room": "Ауд. 215",
+        "type": "Практика"
+      },
+      {
+        "id": "c-1795814752477",
+        "day": "Вт",
+        "time": "13:00",
+        "subject_id": "sub-prog",
+        "type": "Лекция",
+        "room": "Ауд. 101"
+      },
+      {
+        "id": "c-1795814756898",
+        "day": "Пн",
+        "time": "09:00",
+        "subject_id": "sub-prog",
+        "type": "Лекция",
+        "room": "Ауд. 304"
+      },
+      {
+        "id": "c-1795816483731",
+        "day": "Пн",
+        "time": "19:00",
+        "subject_id": "sub-prog",
+        "type": "Встреча",
+        "category": "Встреча",
+        "room": "",
+        "place": ""
+      },
+      {
+        "id": "c-1795816989796",
+        "day": "Чт",
+        "time": "15:00",
+        "subject_id": "sub-prog",
+        "type": "Встреча",
+        "category": "Встреча",
+        "room": "Туран товер",
+        "place": "Туран товер"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "t-1795818664500",
+        "title": "лол",
+        "subject_id": "sub-prog",
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-13",
+        "time": "23:59",
+        "status": "todo"
+      },
+      {
+        "id": "t-1795794024257",
+        "title": "Тренировка 19:00",
+        "subject_id": "sub-1795793976643",
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-29",
+        "time": "23:59",
+        "status": "todo"
+      },
+      {
+        "id": "t-1795794001398",
+        "title": "Тренировка 19:00",
+        "subject_id": "sub-1795793976643",
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-29",
+        "time": "23:59",
+        "status": "done"
+      },
+      {
+        "id": "t1",
+        "title": "Лабораторная работа №8",
+        "subject_id": "sub-prog",
+        "description": "Разработать интерфейс StudyDesk и проверить сценарии.",
+        "deadline": "2026-11-28",
+        "time": "23:59",
+        "priority": "Высокий",
+        "status": "done"
+      },
+      {
+        "id": "t2",
+        "title": "СРСП по методам",
+        "subject_id": "sub-db",
+        "description": "Составить реляционную схему базы данных учебного процесса.",
+        "deadline": "2026-11-29",
+        "time": "18:00",
+        "priority": "Высокий",
+        "status": "inprogress"
+      },
+      {
+        "id": "t3",
+        "title": "Презентация по проекту",
+        "subject_id": "sub-eng",
+        "description": "Подготовить слайды на английском языке о концепции StudyDesk.",
+        "deadline": "2026-12-02",
+        "time": "12:00",
+        "priority": "Средний",
+        "status": "done"
+      },
+      {
+        "id": "t4",
+        "title": "Отчёт по Figma",
+        "subject_id": "sub-prog",
+        "description": "Оформить Style Guide и описание экранов.",
+        "deadline": "2026-11-30",
+        "time": "23:59",
+        "priority": "Высокий",
+        "status": "done"
+      },
+      {
+        "id": "t5",
+        "title": "Курсовой проект (этап 1)",
+        "subject_id": "sub-db",
+        "description": "Проанализировать аналоги и сформировать требования.",
+        "deadline": "2026-12-06",
+        "time": "23:59",
+        "priority": "Средний",
+        "status": "inprogress"
+      },
+      {
+        "id": "t6",
+        "title": "Лабораторная работа №7",
+        "subject_id": "sub-prog",
+        "description": "Сдана и проверена преподавателем.",
+        "deadline": "2026-11-24",
+        "time": "23:59",
+        "priority": "Средний",
+        "status": "todo"
+      },
+      {
+        "id": "t7",
+        "title": "Эссе по английскому",
+        "subject_id": "sub-eng",
+        "description": "Эссе на тему Digital Tools for Students.",
+        "deadline": "2026-11-25",
+        "time": "20:00",
+        "priority": "Низкий",
+        "status": "inprogress"
+      }
+    ]
+  },
+  "ттт": {
+    "user": {
+      "name": "ттт",
+      "group": "",
+      "email": "ттт",
+      "username": "ттт"
+    },
+    "settings": {
+      "lang": "ru",
+      "dark_theme": false,
+      "remind_24h": false,
+      "remind_day": false,
+      "remind_1h": false,
+      "auto_focus": false
+    },
+    "week_index": 0,
+    "subjects": [],
+    "schedule": [],
+    "tasks": []
+  },
+  "marzhik": {
+    "user": {
+      "name": "Махметов Матжан",
+      "group": "",
+      "email": "",
+      "username": "Marzhik"
+    },
+    "settings": {
+      "lang": "ru",
+      "dark_theme": true,
+      "remind_24h": false,
+      "remind_day": false,
+      "remind_1h": false,
+      "auto_focus": false
+    },
+    "week_index": 0,
+    "subjects": [],
+    "schedule": [
+      {
+        "day": "Пн",
+        "time": "14:00",
+        "subject_id": "general",
+        "type": "Встреча",
+        "category": "Встреча",
+        "room": "Убраться дома",
+        "place": "Убраться дома",
+        "id": "c-1795823895290"
+      },
+      {
+        "day": "Вт",
+        "time": "19:00",
+        "subject_id": "general",
+        "type": "Встреча",
+        "category": "Встреча",
+        "room": "Тренировка",
+        "place": "Тренировка",
+        "id": "c-1795823952752"
+      },
+      {
+        "day": "Ср",
+        "time": "20:00",
+        "subject_id": "general",
+        "type": "Встреча",
+        "category": "Встреча",
+        "room": "Англ",
+        "place": "Англ",
+        "id": "c-1795823969498"
+      },
+      {
+        "day": "Пн",
+        "time": "09:00",
+        "subject_id": "general",
+        "type": "Встреча",
+        "category": "Встреча",
+        "room": "Учеба",
+        "place": "Учеба",
+        "id": "c-1795824016036"
+      },
+      {
+        "day": "Пт",
+        "time": "09:00",
+        "subject_id": "general",
+        "type": "Встреча",
+        "category": "Встреча",
+        "room": "Учеба",
+        "place": "Учеба",
+        "id": "c-1795824042479"
+      }
+    ],
+    "tasks": [
+      {
+        "title": "Встретиться с друщьями",
+        "subject_id": null,
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-30",
+        "time": "23:59",
+        "status": "inprogress",
+        "id": "t-1795823862612"
+      },
+      {
+        "title": "написать коды",
+        "subject_id": null,
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-30",
+        "time": "23:59",
+        "status": "todo",
+        "id": "t-1795823850275"
+      },
+      {
+        "title": "Выполнить ДЗ",
+        "subject_id": null,
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-30",
+        "time": "23:59",
+        "status": "todo",
+        "id": "t-1795823841424"
+      },
+      {
+        "title": "Тренировка",
+        "subject_id": null,
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-30",
+        "time": "23:59",
+        "status": "done",
+        "id": "t-1795823803623"
+      },
+      {
+        "title": "Англ",
+        "subject_id": null,
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-29",
+        "time": "23:59",
+        "status": "inprogress",
+        "id": "t-1795823791393"
+      },
+      {
+        "title": "Уборка",
+        "subject_id": null,
+        "priority": "Высокий",
+        "description": "",
+        "deadline": "2026-11-30",
+        "time": "23:59",
+        "status": "inprogress",
+        "id": "t-1795823775790"
+      }
+    ]
+  },
+  "ali123": {
+    "user": {
+      "name": "",
+      "group": "",
+      "email": "89522598186azaz@gmaill.com",
+      "username": "Ali123"
+    },
+    "settings": {
+      "lang": "ru",
+      "dark_theme": false,
+      "remind_24h": true,
+      "remind_day": true,
+      "remind_1h": true,
+      "auto_focus": false
+    },
+    "week_index": 0,
+    "subjects": [],
+    "schedule": [],
+    "tasks": []
+  },
+  "zzzamok42@gmail.com": {
+    "user": {
+      "name": "Иван",
+      "group": "",
+      "email": "zzzamok42@gmail.com",
+      "username": "zzzamok42@gmail.com"
+    },
+    "settings": {
+      "lang": "ru",
+      "dark_theme": false,
+      "remind_24h": true,
+      "remind_day": true,
+      "remind_1h": true,
+      "auto_focus": false
+    },
+    "week_index": 0,
+    "subjects": [],
+    "schedule": [],
+    "tasks": []
+  },
+  "азат": {
+    "user": {
+      "name": "Азат",
+      "group": "",
+      "email": "azatamiralievv@gmail.com",
+      "username": "Азат",
+      "avatar": "initials"
+    },
+    "settings": {
+      "lang": "ru",
+      "dark_theme": false,
+      "remind_24h": true,
+      "remind_day": true,
+      "remind_1h": true,
+      "auto_focus": false
+    },
+    "week_index": 0,
+    "subjects": [],
+    "schedule": [
+      {
+        "id": "c-0f7b1c1c100c4ebb91089f5a9edf862c",
+        "title": "Учеба / Личные проекты",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "13:00",
+        "end_time": "16:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Время для хобби, чтения или личных дел"
+      },
+      {
+        "id": "c-fc606a6a79ed47b4bf4d3618463cfc98",
+        "title": "Спорт и активный отдых",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "16:00",
+        "end_time": "18:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Зал / Улица",
+        "place": "Зал / Улица",
+        "notes": "Выполнение запланированной тренировки"
+      },
+      {
+        "id": "c-a5d2f1e63f9b42269179c79d95fb393d",
+        "title": "Утренние процедуры и завтрак",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "08:00",
+        "end_time": "09:30",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Подъем, завтрак, легкая зарядка"
+      },
+      {
+        "id": "c-ecbfae8ca34a49b5ae1778c0b0409db5",
+        "title": "Личные дела / Учеба",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "09:30",
+        "end_time": "12:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Свободное время, бытовые задачи"
+      },
+      {
+        "id": "c-c1cbe9f02f284321ae041823ae83031a",
+        "title": "Обед и отдых",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "12:00",
+        "end_time": "13:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": ""
+      },
+      {
+        "id": "c-fe5201f96d6d407bae3af6abd65df8d6",
+        "title": "Личные проекты и хобби",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "13:00",
+        "end_time": "16:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Чтение, прогулка или работа над проектами"
+      },
+      {
+        "id": "c-e2b8c35af96c488f8d3c4ae72cf57b02",
+        "title": "Ужин и вечерний отдых",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "18:00",
+        "end_time": "20:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": ""
+      },
+      {
+        "id": "c-3cbb06a057ae4efab02865a2c7fe4d18",
+        "title": "Подготовка ко сну и планирование",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "20:00",
+        "end_time": "22:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Фильм, отдых, подготовка к завтрашнему дню"
+      },
+      {
+        "id": "c-bbe58dea51224e66b5ca14ca71260cb7",
+        "title": "Утренние процедуры и завтрак",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "08:00",
+        "end_time": "09:30",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Начало дня"
+      },
+      {
+        "id": "c-dcaeab55cb16423aad1df60053932919",
+        "title": "Личные дела / Учеба",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "09:30",
+        "end_time": "12:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Утренний продуктивный блок"
+      },
+      {
+        "id": "c-c13dc0690b8d416288bac534dc85b539",
+        "title": "Обед и отдых",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "12:00",
+        "end_time": "13:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Перерыв"
+      },
+      {
+        "id": "c-61dac47db795488c8be615af340dcdb5",
+        "title": "Личные проекты и хобби",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "13:00",
+        "end_time": "16:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Дневной блок"
+      },
+      {
+        "id": "c-0863811565c947cf9290cd8196b48d6d",
+        "title": "План на день (Спорт и активный отдых)",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "16:00",
+        "end_time": "18:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Зал / Улица",
+        "place": "Зал / Улица",
+        "notes": "Тренировка или фитнес"
+      },
+      {
+        "id": "c-e9a35dcb823d4700b57c15558b777231",
+        "title": "Ужин и вечерний отдых",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "18:00",
+        "end_time": "20:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Вечер"
+      },
+      {
+        "id": "c-d31f29312cc749b5a5bc80188cf06104",
+        "title": "Подготовка ко сну и планирование",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "20:00",
+        "end_time": "22:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": "Завершение дня"
+      }
+    ],
+    "tasks": []
+  },
+  "сати": {
+    "user": {
+      "name": "Сатжан",
+      "group": "",
+      "email": "dks@gmail.com",
+      "username": "Сати",
+      "avatar": "initials"
+    },
+    "settings": {
+      "lang": "ru",
+      "dark_theme": false,
+      "remind_24h": true,
+      "remind_day": true,
+      "remind_1h": true,
+      "auto_focus": false
+    },
+    "week_index": 0,
+    "subjects": [
+      {
+        "name": {
+          "ru": "высшая математика",
+          "kz": "высшая математика",
+          "en": "высшая математика"
+        },
+        "short": {
+          "ru": "высшая матем",
+          "kz": "высшая матем",
+          "en": "высшая матем"
+        },
+        "teacher": "Кайдар",
+        "color": "#7C3AED",
+        "grades": [],
+        "materials": [],
+        "notes": "",
+        "id": "sub-e49ca02f4f4a44f2918ca2243153dbec"
+      },
+      {
+        "name": {
+          "ru": "психология",
+          "kz": "психология",
+          "en": "психология"
+        },
+        "short": {
+          "ru": "психология",
+          "kz": "психология",
+          "en": "психология"
+        },
+        "teacher": "Рахимов",
+        "color": "#16A34A",
+        "grades": [],
+        "materials": [],
+        "notes": "",
+        "id": "sub-091e551962254b8e8be9588bbc388095"
+      },
+      {
+        "name": {
+          "ru": "философия",
+          "kz": "философия",
+          "en": "философия"
+        },
+        "short": {
+          "ru": "философия",
+          "kz": "философия",
+          "en": "философия"
+        },
+        "teacher": "абромович",
+        "color": "#F59E0B",
+        "grades": [],
+        "materials": [],
+        "notes": "",
+        "id": "sub-c75709b0ce204f78b424f68497c926b3"
+      }
+    ],
+    "schedule": [
+      {
+        "id": "c-904d3b66913c411182e7333b62c52970",
+        "title": "Ужин и вечерний отдых",
+        "subject_id": "general",
+        "date": "2026-12-19",
+        "day": "Сб",
+        "time": "18:00",
+        "end_time": "20:00",
+        "recurrence": "none",
+        "until": "",
+        "type": "Событие",
+        "category": "Событие",
+        "room": "Дом",
+        "place": "Дом",
+        "notes": ""
+      }
+    ],
+    "tasks": [
+      {
+        "title": "сделать срсп",
+        "subject_id": "sub-e49ca02f4f4a44f2918ca2243153dbec",
+        "priority": "Средний",
+        "description": "на тетради",
+        "deadline": "2026-12-22",
+        "time": "23:59",
+        "status": "inprogress",
+        "photos": [
+          "task_photos\\afbc4e60f84d40e7b94b50411c06eeb0.png"
+        ],
+        "id": "t-b6340d20a5224e86964a547855c344b2"
+      }
+    ]
+  }
+}
